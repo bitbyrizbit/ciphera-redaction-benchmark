@@ -1,0 +1,6048 @@
+{
+  "benchmark_run_version": "Stage_6_Frozen_Execution",
+  "timestamp": "2026-10-13T15:34:05.118287Z",
+  "git_commit": "f77567d3d7b5106895305f64a1aee6aeed635692",
+  "total_documents": 50,
+  "overall": {
+    "micro": {
+      "tp": 149,
+      "tp_exact": 149,
+      "incomplete_tp": 0,
+      "fn": 64,
+      "fp": 274,
+      "dups": 0,
+      "precision": 0.35224586288416077,
+      "recall": 0.6995305164319249,
+      "f1": 0.4685534591194968,
+      "exact_span_ratio": 1.0,
+      "incomplete_span_ratio": 0.0
+    },
+    "macro": {
+      "eligible_classes_count": 22,
+      "precision": 0.2818074211263646,
+      "recall": 0.6715020576131687,
+      "f1": 0.2652861494242571
+    },
+    "privacy_leakage": {
+      "eligible_pii_docs_count": 42,
+      "docs_with_detection_leak": 32,
+      "detection_document_leak_rate": 0.7619047619047619,
+      "docs_with_artifact_residual_leak": 31,
+      "artifact_residual_doc_leak_rate": 0.7380952380952381
+    },
+    "clean_documents": {
+      "total_clean_docs": 8,
+      "clean_docs_with_false_positives": 7,
+      "total_false_positives_in_clean_docs": 15,
+      "clean_doc_false_alarm_rate": 0.875,
+      "clean_doc_false_rejection_rate": 0.0
+    },
+    "per_class": {
+      "AADHAAR_NUMBER": {
+        "tp": 14,
+        "tp_exact": 14,
+        "incomplete_tp": 0,
+        "fn": 22,
+        "fp": 3,
+        "dups": 0,
+        "precision": 0.8235294117647058,
+        "recall": 0.3888888888888889,
+        "f1": 0.5283018867924528,
+        "exact_span_ratio": 1.0
+      },
+      "BANK_ACCOUNT": {
+        "tp": 17,
+        "tp_exact": 17,
+        "incomplete_tp": 0,
+        "fn": 10,
+        "fp": 6,
+        "dups": 0,
+        "precision": 0.7391304347826086,
+        "recall": 0.6296296296296297,
+        "f1": 0.68,
+        "exact_span_ratio": 1.0
+      },
+      "CREDIT_CARD": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 2,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "DATE_OF_BIRTH": {
+        "tp": 14,
+        "tp_exact": 14,
+        "incomplete_tp": 0,
+        "fn": 2,
+        "fp": 8,
+        "dups": 0,
+        "precision": 0.6363636363636364,
+        "recall": 0.875,
+        "f1": 0.7368421052631579,
+        "exact_span_ratio": 1.0
+      },
+      "DATE_TIME": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 4,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "EMAIL_ADDRESS": {
+        "tp": 16,
+        "tp_exact": 16,
+        "incomplete_tp": 0,
+        "fn": 4,
+        "fp": 4,
+        "dups": 0,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8000000000000002,
+        "exact_span_ratio": 1.0
+      },
+      "GST_NUMBER": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 1,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "IFSC_CODE": {
+        "tp": 24,
+        "tp_exact": 24,
+        "incomplete_tp": 0,
+        "fn": 6,
+        "fp": 5,
+        "dups": 0,
+        "precision": 0.8275862068965517,
+        "recall": 0.8,
+        "f1": 0.8135593220338982,
+        "exact_span_ratio": 1.0
+      },
+      "INFERRED_AADHAAR_NUMBER": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 1,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "INFERRED_BANK_ACCOUNT": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 2,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "INFERRED_DATE_OF_BIRTH": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 7,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "INFERRED_IFSC_CODE": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 3,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "INFERRED_IN_VEHICLE_REG": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 1,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "INFERRED_PAN_NUMBER": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 19,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "INFERRED_PERSON": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 63,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "INFERRED_PHONE_NUMBER": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 22,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "IN_VEHICLE_REG": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 3,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "PAN_NUMBER": {
+        "tp": 34,
+        "tp_exact": 34,
+        "incomplete_tp": 0,
+        "fn": 6,
+        "fp": 18,
+        "dups": 0,
+        "precision": 0.6538461538461539,
+        "recall": 0.85,
+        "f1": 0.7391304347826088,
+        "exact_span_ratio": 1.0
+      },
+      "PASSPORT_NUMBER": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 2,
+        "fp": 0,
+        "dups": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "PERSON": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 66,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "exact_span_ratio": null
+      },
+      "PHONE_NUMBER": {
+        "tp": 28,
+        "tp_exact": 28,
+        "incomplete_tp": 0,
+        "fn": 12,
+        "fp": 36,
+        "dups": 0,
+        "precision": 0.4375,
+        "recall": 0.7,
+        "f1": 0.5384615384615384,
+        "exact_span_ratio": 1.0
+      },
+      "VOTER_ID": {
+        "tp": 2,
+        "tp_exact": 2,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "dups": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_span_ratio": 1.0
+      }
+    }
+  },
+  "per_class": {
+    "AADHAAR_NUMBER": {
+      "tp": 14,
+      "tp_exact": 14,
+      "incomplete_tp": 0,
+      "fn": 22,
+      "fp": 3,
+      "dups": 0,
+      "precision": 0.8235294117647058,
+      "recall": 0.3888888888888889,
+      "f1": 0.5283018867924528,
+      "exact_span_ratio": 1.0
+    },
+    "BANK_ACCOUNT": {
+      "tp": 17,
+      "tp_exact": 17,
+      "incomplete_tp": 0,
+      "fn": 10,
+      "fp": 6,
+      "dups": 0,
+      "precision": 0.7391304347826086,
+      "recall": 0.6296296296296297,
+      "f1": 0.68,
+      "exact_span_ratio": 1.0
+    },
+    "CREDIT_CARD": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 2,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "DATE_OF_BIRTH": {
+      "tp": 14,
+      "tp_exact": 14,
+      "incomplete_tp": 0,
+      "fn": 2,
+      "fp": 8,
+      "dups": 0,
+      "precision": 0.6363636363636364,
+      "recall": 0.875,
+      "f1": 0.7368421052631579,
+      "exact_span_ratio": 1.0
+    },
+    "DATE_TIME": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 4,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "EMAIL_ADDRESS": {
+      "tp": 16,
+      "tp_exact": 16,
+      "incomplete_tp": 0,
+      "fn": 4,
+      "fp": 4,
+      "dups": 0,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_span_ratio": 1.0
+    },
+    "GST_NUMBER": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 1,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "IFSC_CODE": {
+      "tp": 24,
+      "tp_exact": 24,
+      "incomplete_tp": 0,
+      "fn": 6,
+      "fp": 5,
+      "dups": 0,
+      "precision": 0.8275862068965517,
+      "recall": 0.8,
+      "f1": 0.8135593220338982,
+      "exact_span_ratio": 1.0
+    },
+    "INFERRED_AADHAAR_NUMBER": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 1,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "INFERRED_BANK_ACCOUNT": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 2,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "INFERRED_DATE_OF_BIRTH": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 7,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "INFERRED_IFSC_CODE": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 3,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "INFERRED_IN_VEHICLE_REG": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 1,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "INFERRED_PAN_NUMBER": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 19,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "INFERRED_PERSON": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 63,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "INFERRED_PHONE_NUMBER": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 22,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "IN_VEHICLE_REG": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 3,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "PAN_NUMBER": {
+      "tp": 34,
+      "tp_exact": 34,
+      "incomplete_tp": 0,
+      "fn": 6,
+      "fp": 18,
+      "dups": 0,
+      "precision": 0.6538461538461539,
+      "recall": 0.85,
+      "f1": 0.7391304347826088,
+      "exact_span_ratio": 1.0
+    },
+    "PASSPORT_NUMBER": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 2,
+      "fp": 0,
+      "dups": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "PERSON": {
+      "tp": 0,
+      "tp_exact": 0,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 66,
+      "dups": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "exact_span_ratio": null
+    },
+    "PHONE_NUMBER": {
+      "tp": 28,
+      "tp_exact": 28,
+      "incomplete_tp": 0,
+      "fn": 12,
+      "fp": 36,
+      "dups": 0,
+      "precision": 0.4375,
+      "recall": 0.7,
+      "f1": 0.5384615384615384,
+      "exact_span_ratio": 1.0
+    },
+    "VOTER_ID": {
+      "tp": 2,
+      "tp_exact": 2,
+      "incomplete_tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "dups": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_span_ratio": 1.0
+    }
+  },
+  "tier_metrics": {
+    "Tier A": {
+      "micro": {
+        "tp": 100,
+        "tp_exact": 100,
+        "incomplete_tp": 0,
+        "fn": 56,
+        "fp": 227,
+        "dups": 0,
+        "precision": 0.3058103975535168,
+        "recall": 0.6410256410256411,
+        "f1": 0.4140786749482402,
+        "exact_span_ratio": 1.0,
+        "incomplete_span_ratio": 0.0
+      },
+      "macro": {
+        "eligible_classes_count": 18,
+        "precision": 0.24172246928819222,
+        "recall": 0.6518784786641929,
+        "f1": 0.23954286847903872
+      },
+      "privacy_leakage": {
+        "eligible_pii_docs_count": 32,
+        "docs_with_detection_leak": 25,
+        "detection_document_leak_rate": 0.78125,
+        "docs_with_artifact_residual_leak": 22,
+        "artifact_residual_doc_leak_rate": 0.6875
+      },
+      "clean_documents": {
+        "total_clean_docs": 0,
+        "clean_docs_with_false_positives": 0,
+        "total_false_positives_in_clean_docs": 0,
+        "clean_doc_false_alarm_rate": null,
+        "clean_doc_false_rejection_rate": null
+      },
+      "per_class": {
+        "AADHAAR_NUMBER": {
+          "tp": 11,
+          "tp_exact": 11,
+          "incomplete_tp": 0,
+          "fn": 17,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.7857142857142857,
+          "recall": 0.39285714285714285,
+          "f1": 0.5238095238095237,
+          "exact_span_ratio": 1.0
+        },
+        "BANK_ACCOUNT": {
+          "tp": 12,
+          "tp_exact": 12,
+          "incomplete_tp": 0,
+          "fn": 9,
+          "fp": 6,
+          "dups": 0,
+          "precision": 0.6666666666666666,
+          "recall": 0.5714285714285714,
+          "f1": 0.6153846153846153,
+          "exact_span_ratio": 1.0
+        },
+        "CREDIT_CARD": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "DATE_OF_BIRTH": {
+          "tp": 8,
+          "tp_exact": 8,
+          "incomplete_tp": 0,
+          "fn": 2,
+          "fp": 8,
+          "dups": 0,
+          "precision": 0.5,
+          "recall": 0.8,
+          "f1": 0.6153846153846154,
+          "exact_span_ratio": 1.0
+        },
+        "DATE_TIME": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 4,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "EMAIL_ADDRESS": {
+          "tp": 7,
+          "tp_exact": 7,
+          "incomplete_tp": 0,
+          "fn": 4,
+          "fp": 4,
+          "dups": 0,
+          "precision": 0.6363636363636364,
+          "recall": 0.6363636363636364,
+          "f1": 0.6363636363636364,
+          "exact_span_ratio": 1.0
+        },
+        "IFSC_CODE": {
+          "tp": 18,
+          "tp_exact": 18,
+          "incomplete_tp": 0,
+          "fn": 6,
+          "fp": 5,
+          "dups": 0,
+          "precision": 0.782608695652174,
+          "recall": 0.75,
+          "f1": 0.7659574468085107,
+          "exact_span_ratio": 1.0
+        },
+        "INFERRED_BANK_ACCOUNT": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 2,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_DATE_OF_BIRTH": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 7,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_IFSC_CODE": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_IN_VEHICLE_REG": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PAN_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 19,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 44,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PHONE_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 20,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "IN_VEHICLE_REG": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PAN_NUMBER": {
+          "tp": 26,
+          "tp_exact": 26,
+          "incomplete_tp": 0,
+          "fn": 6,
+          "fp": 17,
+          "dups": 0,
+          "precision": 0.6046511627906976,
+          "recall": 0.8125,
+          "f1": 0.6933333333333334,
+          "exact_span_ratio": 1.0
+        },
+        "PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 50,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PHONE_NUMBER": {
+          "tp": 18,
+          "tp_exact": 18,
+          "incomplete_tp": 0,
+          "fn": 12,
+          "fp": 30,
+          "dups": 0,
+          "precision": 0.375,
+          "recall": 0.6,
+          "f1": 0.4615384615384615,
+          "exact_span_ratio": 1.0
+        }
+      }
+    },
+    "Tier B": {
+      "micro": {
+        "tp": 49,
+        "tp_exact": 49,
+        "incomplete_tp": 0,
+        "fn": 8,
+        "fp": 47,
+        "dups": 0,
+        "precision": 0.5104166666666666,
+        "recall": 0.8596491228070176,
+        "f1": 0.6405228758169935,
+        "exact_span_ratio": 1.0,
+        "incomplete_span_ratio": 0.0
+      },
+      "macro": {
+        "eligible_classes_count": 15,
+        "precision": 0.5367063492063492,
+        "recall": 0.800925925925926,
+        "f1": 0.47766351295763065
+      },
+      "privacy_leakage": {
+        "eligible_pii_docs_count": 10,
+        "docs_with_detection_leak": 7,
+        "detection_document_leak_rate": 0.7,
+        "docs_with_artifact_residual_leak": 9,
+        "artifact_residual_doc_leak_rate": 0.9
+      },
+      "clean_documents": {
+        "total_clean_docs": 8,
+        "clean_docs_with_false_positives": 7,
+        "total_false_positives_in_clean_docs": 15,
+        "clean_doc_false_alarm_rate": 0.875,
+        "clean_doc_false_rejection_rate": 0.0
+      },
+      "per_class": {
+        "AADHAAR_NUMBER": {
+          "tp": 3,
+          "tp_exact": 3,
+          "incomplete_tp": 0,
+          "fn": 5,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 0.375,
+          "f1": 0.5454545454545454,
+          "exact_span_ratio": 1.0
+        },
+        "BANK_ACCOUNT": {
+          "tp": 5,
+          "tp_exact": 5,
+          "incomplete_tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "f1": 0.9090909090909091,
+          "exact_span_ratio": 1.0
+        },
+        "CREDIT_CARD": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "DATE_OF_BIRTH": {
+          "tp": 6,
+          "tp_exact": 6,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "EMAIL_ADDRESS": {
+          "tp": 9,
+          "tp_exact": 9,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "GST_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "IFSC_CODE": {
+          "tp": 6,
+          "tp_exact": 6,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "INFERRED_AADHAAR_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 19,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PHONE_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 2,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PAN_NUMBER": {
+          "tp": 8,
+          "tp_exact": 8,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1": 0.9411764705882353,
+          "exact_span_ratio": 1.0
+        },
+        "PASSPORT_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 2,
+          "fp": 0,
+          "dups": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 16,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PHONE_NUMBER": {
+          "tp": 10,
+          "tp_exact": 10,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 6,
+          "dups": 0,
+          "precision": 0.625,
+          "recall": 1.0,
+          "f1": 0.7692307692307693,
+          "exact_span_ratio": 1.0
+        },
+        "VOTER_ID": {
+          "tp": 2,
+          "tp_exact": 2,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        }
+      }
+    }
+  },
+  "category_metrics": {
+    "native_digital_pdf": {
+      "micro": {
+        "tp": 32,
+        "tp_exact": 32,
+        "incomplete_tp": 0,
+        "fn": 8,
+        "fp": 42,
+        "dups": 0,
+        "precision": 0.43243243243243246,
+        "recall": 0.8,
+        "f1": 0.5614035087719298,
+        "exact_span_ratio": 1.0,
+        "incomplete_span_ratio": 0.0
+      },
+      "macro": {
+        "eligible_classes_count": 12,
+        "precision": 0.42178469678469677,
+        "recall": 0.7391156462585035,
+        "f1": 0.4004732195908667
+      },
+      "privacy_leakage": {
+        "eligible_pii_docs_count": 8,
+        "docs_with_detection_leak": 4,
+        "detection_document_leak_rate": 0.5,
+        "docs_with_artifact_residual_leak": 7,
+        "artifact_residual_doc_leak_rate": 0.875
+      },
+      "clean_documents": {
+        "total_clean_docs": 0,
+        "clean_docs_with_false_positives": 0,
+        "total_false_positives_in_clean_docs": 0,
+        "clean_doc_false_alarm_rate": null,
+        "clean_doc_false_rejection_rate": null
+      },
+      "per_class": {
+        "AADHAAR_NUMBER": {
+          "tp": 1,
+          "tp_exact": 1,
+          "incomplete_tp": 0,
+          "fn": 3,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4,
+          "exact_span_ratio": 1.0
+        },
+        "BANK_ACCOUNT": {
+          "tp": 3,
+          "tp_exact": 3,
+          "incomplete_tp": 0,
+          "fn": 2,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.5,
+          "recall": 0.6,
+          "f1": 0.5454545454545454,
+          "exact_span_ratio": 1.0
+        },
+        "DATE_OF_BIRTH": {
+          "tp": 2,
+          "tp_exact": 2,
+          "incomplete_tp": 0,
+          "fn": 1,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "f1": 0.5,
+          "exact_span_ratio": 1.0
+        },
+        "EMAIL_ADDRESS": {
+          "tp": 6,
+          "tp_exact": 6,
+          "incomplete_tp": 0,
+          "fn": 1,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.8571428571428571,
+          "recall": 0.8571428571428571,
+          "f1": 0.8571428571428571,
+          "exact_span_ratio": 1.0
+        },
+        "IFSC_CODE": {
+          "tp": 4,
+          "tp_exact": 4,
+          "incomplete_tp": 0,
+          "fn": 1,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8000000000000002,
+          "exact_span_ratio": 1.0
+        },
+        "INFERRED_BANK_ACCOUNT": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 2,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PAN_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 13,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PHONE_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 2,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PAN_NUMBER": {
+          "tp": 8,
+          "tp_exact": 8,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1": 0.9411764705882353,
+          "exact_span_ratio": 1.0
+        },
+        "PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 10,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PHONE_NUMBER": {
+          "tp": 8,
+          "tp_exact": 8,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 5,
+          "dups": 0,
+          "precision": 0.6153846153846154,
+          "recall": 1.0,
+          "f1": 0.761904761904762,
+          "exact_span_ratio": 1.0
+        }
+      }
+    },
+    "scanned_degraded": {
+      "micro": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 27,
+        "fp": 71,
+        "dups": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact_span_ratio": null,
+        "incomplete_span_ratio": null
+      },
+      "macro": {
+        "eligible_classes_count": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "privacy_leakage": {
+        "eligible_pii_docs_count": 8,
+        "docs_with_detection_leak": 8,
+        "detection_document_leak_rate": 1.0,
+        "docs_with_artifact_residual_leak": 0,
+        "artifact_residual_doc_leak_rate": 0.0
+      },
+      "clean_documents": {
+        "total_clean_docs": 0,
+        "clean_docs_with_false_positives": 0,
+        "total_false_positives_in_clean_docs": 0,
+        "clean_doc_false_alarm_rate": null,
+        "clean_doc_false_rejection_rate": null
+      },
+      "per_class": {
+        "AADHAAR_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 5,
+          "fp": 0,
+          "dups": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "BANK_ACCOUNT": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 2,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "DATE_OF_BIRTH": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "dups": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "EMAIL_ADDRESS": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 3,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "IFSC_CODE": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 2,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PAN_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 9,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 15,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PHONE_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 15,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PAN_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 6,
+          "fp": 8,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 7,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PHONE_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 8,
+          "fp": 12,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        }
+      }
+    },
+    "bilingual_indic": {
+      "micro": {
+        "tp": 31,
+        "tp_exact": 31,
+        "incomplete_tp": 0,
+        "fn": 6,
+        "fp": 27,
+        "dups": 0,
+        "precision": 0.5344827586206896,
+        "recall": 0.8378378378378378,
+        "f1": 0.6526315789473685,
+        "exact_span_ratio": 1.0,
+        "incomplete_span_ratio": 0.0
+      },
+      "macro": {
+        "eligible_classes_count": 10,
+        "precision": 0.6571428571428571,
+        "recall": 0.8903061224489797,
+        "f1": 0.6195804195804195
+      },
+      "privacy_leakage": {
+        "eligible_pii_docs_count": 8,
+        "docs_with_detection_leak": 6,
+        "detection_document_leak_rate": 0.75,
+        "docs_with_artifact_residual_leak": 8,
+        "artifact_residual_doc_leak_rate": 1.0
+      },
+      "clean_documents": {
+        "total_clean_docs": 0,
+        "clean_docs_with_false_positives": 0,
+        "total_false_positives_in_clean_docs": 0,
+        "clean_doc_false_alarm_rate": null,
+        "clean_doc_false_rejection_rate": null
+      },
+      "per_class": {
+        "AADHAAR_NUMBER": {
+          "tp": 3,
+          "tp_exact": 3,
+          "incomplete_tp": 0,
+          "fn": 5,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 0.375,
+          "f1": 0.5454545454545454,
+          "exact_span_ratio": 1.0
+        },
+        "BANK_ACCOUNT": {
+          "tp": 6,
+          "tp_exact": 6,
+          "incomplete_tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 0.8571428571428571,
+          "f1": 0.923076923076923,
+          "exact_span_ratio": 1.0
+        },
+        "DATE_OF_BIRTH": {
+          "tp": 2,
+          "tp_exact": 2,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "EMAIL_ADDRESS": {
+          "tp": 1,
+          "tp_exact": 1,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "IFSC_CODE": {
+          "tp": 7,
+          "tp_exact": 7,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "INFERRED_PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 6,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PHONE_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PAN_NUMBER": {
+          "tp": 4,
+          "tp_exact": 4,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 14,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PHONE_NUMBER": {
+          "tp": 8,
+          "tp_exact": 8,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 6,
+          "dups": 0,
+          "precision": 0.5714285714285714,
+          "recall": 1.0,
+          "f1": 0.7272727272727273,
+          "exact_span_ratio": 1.0
+        }
+      }
+    },
+    "dense_table": {
+      "micro": {
+        "tp": 37,
+        "tp_exact": 37,
+        "incomplete_tp": 0,
+        "fn": 15,
+        "fp": 87,
+        "dups": 0,
+        "precision": 0.29838709677419356,
+        "recall": 0.7115384615384616,
+        "f1": 0.4204545454545454,
+        "exact_span_ratio": 1.0,
+        "incomplete_span_ratio": 0.0
+      },
+      "macro": {
+        "eligible_classes_count": 16,
+        "precision": 0.20643939393939392,
+        "recall": 0.683044733044733,
+        "f1": 0.2204059829059829
+      },
+      "privacy_leakage": {
+        "eligible_pii_docs_count": 8,
+        "docs_with_detection_leak": 7,
+        "detection_document_leak_rate": 0.875,
+        "docs_with_artifact_residual_leak": 7,
+        "artifact_residual_doc_leak_rate": 0.875
+      },
+      "clean_documents": {
+        "total_clean_docs": 0,
+        "clean_docs_with_false_positives": 0,
+        "total_false_positives_in_clean_docs": 0,
+        "clean_doc_false_alarm_rate": null,
+        "clean_doc_false_rejection_rate": null
+      },
+      "per_class": {
+        "AADHAAR_NUMBER": {
+          "tp": 7,
+          "tp_exact": 7,
+          "incomplete_tp": 0,
+          "fn": 4,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.7,
+          "recall": 0.6363636363636364,
+          "f1": 0.6666666666666666,
+          "exact_span_ratio": 1.0
+        },
+        "BANK_ACCOUNT": {
+          "tp": 3,
+          "tp_exact": 3,
+          "incomplete_tp": 0,
+          "fn": 4,
+          "fp": 2,
+          "dups": 0,
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "f1": 0.5,
+          "exact_span_ratio": 1.0
+        },
+        "CREDIT_CARD": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "DATE_OF_BIRTH": {
+          "tp": 4,
+          "tp_exact": 4,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 5,
+          "dups": 0,
+          "precision": 0.4444444444444444,
+          "recall": 1.0,
+          "f1": 0.6153846153846153,
+          "exact_span_ratio": 1.0
+        },
+        "DATE_TIME": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 4,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "IFSC_CODE": {
+          "tp": 7,
+          "tp_exact": 7,
+          "incomplete_tp": 0,
+          "fn": 3,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.7,
+          "recall": 0.7,
+          "f1": 0.7,
+          "exact_span_ratio": 1.0
+        },
+        "INFERRED_DATE_OF_BIRTH": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 7,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_IFSC_CODE": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_IN_VEHICLE_REG": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PAN_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 9,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 10,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PHONE_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 2,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "IN_VEHICLE_REG": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PAN_NUMBER": {
+          "tp": 14,
+          "tp_exact": 14,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 8,
+          "dups": 0,
+          "precision": 0.6363636363636364,
+          "recall": 1.0,
+          "f1": 0.7777777777777778,
+          "exact_span_ratio": 1.0
+        },
+        "PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 19,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PHONE_NUMBER": {
+          "tp": 2,
+          "tp_exact": 2,
+          "incomplete_tp": 0,
+          "fn": 4,
+          "fp": 7,
+          "dups": 0,
+          "precision": 0.2222222222222222,
+          "recall": 0.3333333333333333,
+          "f1": 0.26666666666666666,
+          "exact_span_ratio": 1.0
+        }
+      }
+    },
+    "public_template": {
+      "micro": {
+        "tp": 22,
+        "tp_exact": 22,
+        "incomplete_tp": 0,
+        "fn": 3,
+        "fp": 26,
+        "dups": 0,
+        "precision": 0.4583333333333333,
+        "recall": 0.88,
+        "f1": 0.6027397260273972,
+        "exact_span_ratio": 1.0,
+        "incomplete_span_ratio": 0.0
+      },
+      "macro": {
+        "eligible_classes_count": 12,
+        "precision": 0.61875,
+        "recall": 0.90625,
+        "f1": 0.5881766381766382
+      },
+      "privacy_leakage": {
+        "eligible_pii_docs_count": 5,
+        "docs_with_detection_leak": 3,
+        "detection_document_leak_rate": 0.6,
+        "docs_with_artifact_residual_leak": 4,
+        "artifact_residual_doc_leak_rate": 0.8
+      },
+      "clean_documents": {
+        "total_clean_docs": 0,
+        "clean_docs_with_false_positives": 0,
+        "total_false_positives_in_clean_docs": 0,
+        "clean_doc_false_alarm_rate": null,
+        "clean_doc_false_rejection_rate": null
+      },
+      "per_class": {
+        "AADHAAR_NUMBER": {
+          "tp": 1,
+          "tp_exact": 1,
+          "incomplete_tp": 0,
+          "fn": 3,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4,
+          "exact_span_ratio": 1.0
+        },
+        "BANK_ACCOUNT": {
+          "tp": 2,
+          "tp_exact": 2,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "DATE_OF_BIRTH": {
+          "tp": 2,
+          "tp_exact": 2,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "EMAIL_ADDRESS": {
+          "tp": 5,
+          "tp_exact": 5,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "GST_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "IFSC_CODE": {
+          "tp": 2,
+          "tp_exact": 2,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "INFERRED_PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 12,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PHONE_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PAN_NUMBER": {
+          "tp": 4,
+          "tp_exact": 4,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888888888888889,
+          "exact_span_ratio": 1.0
+        },
+        "PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 8,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PHONE_NUMBER": {
+          "tp": 5,
+          "tp_exact": 5,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.625,
+          "recall": 1.0,
+          "f1": 0.7692307692307693,
+          "exact_span_ratio": 1.0
+        },
+        "VOTER_ID": {
+          "tp": 1,
+          "tp_exact": 1,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        }
+      }
+    },
+    "independent_mock_kyc": {
+      "micro": {
+        "tp": 27,
+        "tp_exact": 27,
+        "incomplete_tp": 0,
+        "fn": 5,
+        "fp": 21,
+        "dups": 0,
+        "precision": 0.5625,
+        "recall": 0.84375,
+        "f1": 0.675,
+        "exact_span_ratio": 1.0,
+        "incomplete_span_ratio": 0.0
+      },
+      "macro": {
+        "eligible_classes_count": 14,
+        "precision": 0.5865384615384616,
+        "recall": 0.8055555555555556,
+        "f1": 0.5209314495028781
+      },
+      "privacy_leakage": {
+        "eligible_pii_docs_count": 5,
+        "docs_with_detection_leak": 4,
+        "detection_document_leak_rate": 0.8,
+        "docs_with_artifact_residual_leak": 5,
+        "artifact_residual_doc_leak_rate": 1.0
+      },
+      "clean_documents": {
+        "total_clean_docs": 0,
+        "clean_docs_with_false_positives": 0,
+        "total_false_positives_in_clean_docs": 0,
+        "clean_doc_false_alarm_rate": null,
+        "clean_doc_false_rejection_rate": null
+      },
+      "per_class": {
+        "AADHAAR_NUMBER": {
+          "tp": 2,
+          "tp_exact": 2,
+          "incomplete_tp": 0,
+          "fn": 2,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "exact_span_ratio": 1.0
+        },
+        "BANK_ACCOUNT": {
+          "tp": 3,
+          "tp_exact": 3,
+          "incomplete_tp": 0,
+          "fn": 1,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "exact_span_ratio": 1.0
+        },
+        "CREDIT_CARD": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "DATE_OF_BIRTH": {
+          "tp": 4,
+          "tp_exact": 4,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "EMAIL_ADDRESS": {
+          "tp": 4,
+          "tp_exact": 4,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "IFSC_CODE": {
+          "tp": 4,
+          "tp_exact": 4,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "INFERRED_AADHAAR_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 7,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "INFERRED_PHONE_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 1,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PAN_NUMBER": {
+          "tp": 4,
+          "tp_exact": 4,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        },
+        "PASSPORT_NUMBER": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 2,
+          "fp": 0,
+          "dups": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PERSON": {
+          "tp": 0,
+          "tp_exact": 0,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 8,
+          "dups": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "exact_span_ratio": null
+        },
+        "PHONE_NUMBER": {
+          "tp": 5,
+          "tp_exact": 5,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 3,
+          "dups": 0,
+          "precision": 0.625,
+          "recall": 1.0,
+          "f1": 0.7692307692307693,
+          "exact_span_ratio": 1.0
+        },
+        "VOTER_ID": {
+          "tp": 1,
+          "tp_exact": 1,
+          "incomplete_tp": 0,
+          "fn": 0,
+          "fp": 0,
+          "dups": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_span_ratio": 1.0
+        }
+      }
+    },
+    "hard_negative": {
+      "micro": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "dups": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exact_span_ratio": null,
+        "incomplete_span_ratio": null
+      },
+      "macro": {
+        "eligible_classes_count": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "privacy_leakage": {
+        "eligible_pii_docs_count": 0,
+        "docs_with_detection_leak": 0,
+        "detection_document_leak_rate": null,
+        "docs_with_artifact_residual_leak": 0,
+        "artifact_residual_doc_leak_rate": null
+      },
+      "clean_documents": {
+        "total_clean_docs": 8,
+        "clean_docs_with_false_positives": 7,
+        "total_false_positives_in_clean_docs": 15,
+        "clean_doc_false_alarm_rate": 0.875,
+        "clean_doc_false_rejection_rate": 0.0
+      },
+      "per_class": {}
+    }
+  },
+  "residual_leak_audit": [
+    {
+      "document_id": "tier_a_digital_01",
+      "category": "native_digital_pdf",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 3 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (46.0pt) insufficient for entity of length 10 (min expected 48.1pt); Fragment Leak: Residual leading characters of PERSON detected; Fragment Leak: Residual leading characters of INFERRED_PERSON detected]"
+    },
+    {
+      "document_id": "tier_a_digital_02",
+      "category": "native_digital_pdf",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 2 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (45.5pt) insufficient for entity of length 10 (min expected 48.1pt); Fragment Leak: Residual leading characters of INFERRED_PERSON detected]"
+    },
+    {
+      "document_id": "tier_a_digital_03",
+      "category": "native_digital_pdf",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (123.1pt) insufficient for entity of length 27 (min expected 129.8pt)]"
+    },
+    {
+      "document_id": "tier_a_digital_05",
+      "category": "native_digital_pdf",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 3 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (162.2pt) insufficient for entity of length 34 (min expected 163.5pt); Fragment Leak: Residual trailing characters of PERSON detected; Fragment Leak: Residual leading characters of PERSON detected]"
+    },
+    {
+      "document_id": "tier_a_digital_06",
+      "category": "native_digital_pdf",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (124.3pt) insufficient for entity of length 27 (min expected 129.8pt)]"
+    },
+    {
+      "document_id": "tier_a_digital_07",
+      "category": "native_digital_pdf",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (121.2pt) insufficient for entity of length 28 (min expected 134.7pt)]"
+    },
+    {
+      "document_id": "tier_a_digital_08",
+      "category": "native_digital_pdf",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 2 leak(s) detected post-redaction. [Geometry Leak (Page 2): Redaction bbox width (132.4pt) insufficient for entity of length 28 (min expected 134.7pt); Geometry Leak (Page 2): Redaction bbox width (44.0pt) insufficient for entity of length 10 (min expected 48.1pt)]"
+    },
+    {
+      "document_id": "tier_a_bilingual_01",
+      "category": "bilingual_indic",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 6 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (24.0pt) insufficient for entity of length 5 (min expected 24.0pt); Geometry Leak (Page 1): Redaction bbox width (47.4pt) insufficient for entity of length 10 (min expected 48.1pt); Geometry Leak (Page 1): Redaction bbox width (48.4pt) insufficient for entity of length 11 (min expected 52.9pt)]"
+    },
+    {
+      "document_id": "tier_a_bilingual_02",
+      "category": "bilingual_indic",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 3 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (39.5pt) insufficient for entity of length 10 (min expected 48.1pt); Geometry Leak (Page 1): Redaction bbox width (43.8pt) insufficient for entity of length 10 (min expected 48.1pt); Fragment Leak: Residual leading characters of PERSON detected]"
+    },
+    {
+      "document_id": "tier_a_bilingual_03",
+      "category": "bilingual_indic",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 3 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (96.0pt) insufficient for entity of length 20 (min expected 96.2pt); Geometry Leak (Page 1): Redaction bbox width (43.6pt) insufficient for entity of length 10 (min expected 48.1pt); Fragment Leak: Residual trailing characters of INFERRED_PERSON detected]"
+    },
+    {
+      "document_id": "tier_a_bilingual_04",
+      "category": "bilingual_indic",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 5 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (62.2pt) insufficient for entity of length 13 (min expected 62.5pt); Geometry Leak (Page 1): Redaction bbox width (31.0pt) insufficient for entity of length 7 (min expected 33.7pt); Geometry Leak (Page 1): Redaction bbox width (46.1pt) insufficient for entity of length 10 (min expected 48.1pt)]"
+    },
+    {
+      "document_id": "tier_a_bilingual_05",
+      "category": "bilingual_indic",
+      "tier": "Tier A",
+      "leak_evidence_type": "RESIDUAL_FRAGMENT_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Fragment Leak: Residual trailing characters of INFERRED_PERSON detected]"
+    },
+    {
+      "document_id": "tier_a_bilingual_06",
+      "category": "bilingual_indic",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 2 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (46.5pt) insufficient for entity of length 10 (min expected 48.1pt); Fragment Leak: Residual trailing characters of INFERRED_PERSON detected]"
+    },
+    {
+      "document_id": "tier_a_bilingual_07",
+      "category": "bilingual_indic",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 4 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (71.7pt) insufficient for entity of length 15 (min expected 72.1pt); Geometry Leak (Page 1): Redaction bbox width (46.2pt) insufficient for entity of length 10 (min expected 48.1pt); Geometry Leak (Page 1): Redaction bbox width (177.5pt) insufficient for entity of length 37 (min expected 177.9pt)]"
+    },
+    {
+      "document_id": "tier_a_bilingual_08",
+      "category": "bilingual_indic",
+      "tier": "Tier A",
+      "leak_evidence_type": "RESIDUAL_FRAGMENT_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Fragment Leak: Residual trailing characters of INFERRED_PERSON detected]"
+    },
+    {
+      "document_id": "tier_a_table_01",
+      "category": "dense_table",
+      "tier": "Tier A",
+      "leak_evidence_type": "RESIDUAL_FRAGMENT_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Fragment Leak: Residual trailing characters of DATE_TIME detected]"
+    },
+    {
+      "document_id": "tier_a_table_03",
+      "category": "dense_table",
+      "tier": "Tier A",
+      "leak_evidence_type": "OCR_VISUAL_LEAK",
+      "verification_message": "Verification failed: 10 leak(s) detected post-redaction. [Visual Leak (Page 1): OCR found potential Aadhaar structure; Visual Leak (Page 1): OCR found potential Aadhaar structure; Visual Leak (Page 1): OCR found potential Aadhaar structure]"
+    },
+    {
+      "document_id": "tier_a_table_04",
+      "category": "dense_table",
+      "tier": "Tier A",
+      "leak_evidence_type": "OCR_VISUAL_LEAK",
+      "verification_message": "Verification failed: 13 leak(s) detected post-redaction. [Visual Leak (Page 1): OCR found potential Aadhaar structure; Visual Leak (Page 1): OCR found potential Aadhaar structure; Visual Leak (Page 1): OCR found potential Aadhaar structure]"
+    },
+    {
+      "document_id": "tier_a_table_05",
+      "category": "dense_table",
+      "tier": "Tier A",
+      "leak_evidence_type": "RESIDUAL_FRAGMENT_LEAK",
+      "verification_message": "Verification failed: 2 leak(s) detected post-redaction. [Fragment Leak: Residual leading characters of INFERRED_IFSC_CODE detected; Fragment Leak: Residual leading characters of INFERRED_PHONE_NUMBER detected]"
+    },
+    {
+      "document_id": "tier_a_table_06",
+      "category": "dense_table",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (42.8pt) insufficient for entity of length 10 (min expected 43.3pt)]"
+    },
+    {
+      "document_id": "tier_a_table_07",
+      "category": "dense_table",
+      "tier": "Tier A",
+      "leak_evidence_type": "TEXT_LAYER_REGEX_LEAK",
+      "verification_message": "Verification failed: 3 leak(s) detected post-redaction. [Regex Leak: PHONE_GENERIC pattern detected; Regex Leak: PHONE_GENERIC pattern detected; Regex Leak: PHONE_GENERIC pattern detected]"
+    },
+    {
+      "document_id": "tier_a_table_08",
+      "category": "dense_table",
+      "tier": "Tier A",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (41.2pt) insufficient for entity of length 10 (min expected 43.3pt)]"
+    },
+    {
+      "document_id": "tier_b_public_01",
+      "category": "public_template",
+      "tier": "Tier B",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 2 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (45.5pt) insufficient for entity of length 10 (min expected 48.1pt); Fragment Leak: Residual leading characters of INFERRED_PERSON detected]"
+    },
+    {
+      "document_id": "tier_b_public_02",
+      "category": "public_template",
+      "tier": "Tier B",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (45.5pt) insufficient for entity of length 10 (min expected 48.1pt)]"
+    },
+    {
+      "document_id": "tier_b_public_04",
+      "category": "public_template",
+      "tier": "Tier B",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Expected wiped region contains unredacted text]"
+    },
+    {
+      "document_id": "tier_b_public_05",
+      "category": "public_template",
+      "tier": "Tier B",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (112.0pt) insufficient for entity of length 24 (min expected 115.4pt)]"
+    },
+    {
+      "document_id": "tier_b_mock_kyc_01",
+      "category": "independent_mock_kyc",
+      "tier": "Tier B",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 2 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (45.5pt) insufficient for entity of length 10 (min expected 48.1pt); Geometry Leak (Page 1): Expected wiped region contains unredacted text]"
+    },
+    {
+      "document_id": "tier_b_mock_kyc_02",
+      "category": "independent_mock_kyc",
+      "tier": "Tier B",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (126.0pt) insufficient for entity of length 27 (min expected 129.8pt)]"
+    },
+    {
+      "document_id": "tier_b_mock_kyc_03",
+      "category": "independent_mock_kyc",
+      "tier": "Tier B",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 3 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (124.9pt) insufficient for entity of length 26 (min expected 125.0pt); Geometry Leak (Page 1): Redaction bbox width (45.5pt) insufficient for entity of length 10 (min expected 48.1pt); Geometry Leak (Page 1): Redaction bbox width (48.1pt) insufficient for entity of length 10 (min expected 48.1pt)]"
+    },
+    {
+      "document_id": "tier_b_mock_kyc_04",
+      "category": "independent_mock_kyc",
+      "tier": "Tier B",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 2 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (45.5pt) insufficient for entity of length 10 (min expected 48.1pt); Fragment Leak: Residual leading characters of INFERRED_PERSON detected]"
+    },
+    {
+      "document_id": "tier_b_mock_kyc_05",
+      "category": "independent_mock_kyc",
+      "tier": "Tier B",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 2 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (45.5pt) insufficient for entity of length 10 (min expected 48.1pt); Fragment Leak: Residual leading characters of IFSC_CODE detected]"
+    },
+    {
+      "document_id": "tier_b_hard_neg_01",
+      "category": "hard_negative",
+      "tier": "Tier B",
+      "leak_evidence_type": "TEXT_LAYER_REGEX_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Regex Leak: CREDIT_CARD pattern detected]"
+    },
+    {
+      "document_id": "tier_b_hard_neg_02",
+      "category": "hard_negative",
+      "tier": "Tier B",
+      "leak_evidence_type": "OCR_VISUAL_LEAK",
+      "verification_message": "Verification failed: 7 leak(s) detected post-redaction. [Visual Leak (Page 1): OCR found potential PAN structure; Visual Leak (Page 1): OCR found potential Aadhaar structure; Visual Leak (Page 1): OCR found potential Aadhaar structure]"
+    },
+    {
+      "document_id": "tier_b_hard_neg_05",
+      "category": "hard_negative",
+      "tier": "Tier B",
+      "leak_evidence_type": "GEOMETRY_ENVELOPE_LEAK",
+      "verification_message": "Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (51.1pt) insufficient for entity of length 11 (min expected 52.9pt)]"
+    },
+    {
+      "document_id": "tier_b_hard_neg_08",
+      "category": "hard_negative",
+      "tier": "Tier B",
+      "leak_evidence_type": "RESIDUAL_FRAGMENT_LEAK",
+      "verification_message": "Verification failed: 5 leak(s) detected post-redaction. [Regex Leak: CREDIT_CARD pattern detected; Fragment Leak: Residual trailing characters of DATE_TIME detected; Fragment Leak: Residual trailing characters of DATE_TIME detected]"
+    }
+  ],
+  "diagnostics": [
+    {
+      "doc_id": "tier_a_digital_01",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 132,
+      "end": 146,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_digital_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_01_det_001",
+      "entity_type": "PERSON",
+      "start": 92,
+      "end": 108,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_01_det_002",
+      "entity_type": "PERSON",
+      "start": 109,
+      "end": 130,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_01_det_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 133,
+      "end": 146,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_01_det_007",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 350,
+      "end": 359,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_01_det_008",
+      "entity_type": "DATE_OF_BIRTH",
+      "start": 382,
+      "end": 392,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_01_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 40,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_01_det_010",
+      "entity_type": "INFERRED_PERSON",
+      "start": 41,
+      "end": 75,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_01_det_011",
+      "entity_type": "INFERRED_PERSON",
+      "start": 258,
+      "end": 316,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_02_det_001",
+      "entity_type": "PERSON",
+      "start": 94,
+      "end": 109,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_02_det_006",
+      "entity_type": "INFERRED_PERSON",
+      "start": 46,
+      "end": 79,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_02_det_007",
+      "entity_type": "INFERRED_PERSON",
+      "start": 242,
+      "end": 292,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_02_det_008",
+      "entity_type": "INFERRED_PERSON",
+      "start": 293,
+      "end": 342,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_03",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_004",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 246,
+      "end": 258,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 12,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_digital_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_03_det_001",
+      "entity_type": "PHONE_NUMBER",
+      "start": 62,
+      "end": 73,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_03_det_002",
+      "entity_type": "PERSON",
+      "start": 91,
+      "end": 110,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_03_det_006",
+      "entity_type": "PHONE_NUMBER",
+      "start": 247,
+      "end": 258,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_03_det_008",
+      "entity_type": "DATE_OF_BIRTH",
+      "start": 326,
+      "end": 336,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_03_det_009",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 0,
+      "end": 44,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_04_det_001",
+      "entity_type": "PERSON",
+      "start": 96,
+      "end": 114,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_04_det_007",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 44,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_04_det_008",
+      "entity_type": "INFERRED_PERSON",
+      "start": 45,
+      "end": 79,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_04_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 270,
+      "end": 316,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_05",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 154,
+      "end": 168,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_digital_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_05_det_001",
+      "entity_type": "PERSON",
+      "start": 81,
+      "end": 89,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_05_det_002",
+      "entity_type": "PERSON",
+      "start": 91,
+      "end": 112,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_05_det_004",
+      "entity_type": "PHONE_NUMBER",
+      "start": 154,
+      "end": 168,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_05_det_008",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 46,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_05_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 47,
+      "end": 80,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_05_det_010",
+      "entity_type": "INFERRED_PERSON",
+      "start": 268,
+      "end": 320,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_06_det_001",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 62,
+      "end": 78,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_06_det_002",
+      "entity_type": "PERSON",
+      "start": 95,
+      "end": 114,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_06_det_008",
+      "entity_type": "INFERRED_BANK_ACCOUNT",
+      "start": 0,
+      "end": 47,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_07_det_001",
+      "entity_type": "PERSON",
+      "start": 95,
+      "end": 109,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_07_det_007",
+      "entity_type": "INFERRED_PERSON",
+      "start": 47,
+      "end": 78,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_07_det_008",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 0,
+      "end": 46,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 106,
+      "end": 120,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_004",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 82,
+      "end": 95,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 13,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_005",
+      "entity_type": "IFSC_CODE",
+      "start": 122,
+      "end": 133,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 11,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_006",
+      "entity_type": "EMAIL_ADDRESS",
+      "start": 165,
+      "end": 193,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 28,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_007",
+      "entity_type": "DATE_OF_BIRTH",
+      "start": 222,
+      "end": 232,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_08_det_001",
+      "entity_type": "PAN_NUMBER",
+      "start": 7,
+      "end": 17,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_08_det_002",
+      "entity_type": "PERSON",
+      "start": 65,
+      "end": 76,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_08_det_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 106,
+      "end": 120,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_08_det_006",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 327,
+      "end": 340,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_08_det_007",
+      "entity_type": "IFSC_CODE",
+      "start": 367,
+      "end": 378,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_08_det_008",
+      "entity_type": "EMAIL_ADDRESS",
+      "start": 410,
+      "end": 438,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_08_det_009",
+      "entity_type": "DATE_OF_BIRTH",
+      "start": 467,
+      "end": 477,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_08_det_010",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 178,
+      "end": 244,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_digital_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_digital_08_det_011",
+      "entity_type": "INFERRED_BANK_ACCOUNT",
+      "start": 245,
+      "end": 291,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 0,
+      "end": 14,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "PAN_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_01_det_001",
+      "entity_type": "PERSON",
+      "start": 63,
+      "end": 68,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_01_det_002",
+      "entity_type": "PERSON",
+      "start": 69,
+      "end": 74,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_01_det_003",
+      "entity_type": "PERSON",
+      "start": 75,
+      "end": 80,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_01_det_004",
+      "entity_type": "PERSON",
+      "start": 81,
+      "end": 88,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_01_det_005",
+      "entity_type": "PHONE_NUMBER",
+      "start": 98,
+      "end": 101,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_01_det_006",
+      "entity_type": "PHONE_NUMBER",
+      "start": 102,
+      "end": 106,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_01_det_007",
+      "entity_type": "PHONE_NUMBER",
+      "start": 107,
+      "end": 111,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_01_det_008",
+      "entity_type": "INFERRED_PERSON",
+      "start": 14,
+      "end": 22,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_01_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 94,
+      "end": 97,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_01_det_010",
+      "entity_type": "INFERRED_PERSON",
+      "start": 125,
+      "end": 134,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_01_det_011",
+      "entity_type": "INFERRED_PERSON",
+      "start": 167,
+      "end": 176,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_02",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "DATE_OF_BIRTH",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_02",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 0,
+      "end": 14,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_02",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_02",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_004",
+      "entity_type": "EMAIL_ADDRESS",
+      "start": 0,
+      "end": 25,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 25,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_02_det_001",
+      "entity_type": "EMAIL_ADDRESS",
+      "start": 177,
+      "end": 202,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "PAN_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "PHONE_NUMBER",
+      "start": 0,
+      "end": 15,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 15,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "EMAIL_ADDRESS",
+      "start": 0,
+      "end": 21,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 21,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_001",
+      "entity_type": "PAN_NUMBER",
+      "start": 83,
+      "end": 93,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_002",
+      "entity_type": "PHONE_NUMBER",
+      "start": 115,
+      "end": 120,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 121,
+      "end": 126,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_004",
+      "entity_type": "EMAIL_ADDRESS",
+      "start": 156,
+      "end": 177,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_005",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 5,
+      "end": 12,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_006",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 13,
+      "end": 20,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_007",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 53,
+      "end": 58,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_008",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 59,
+      "end": 67,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_009",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 104,
+      "end": 110,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_010",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 111,
+      "end": 114,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_011",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 136,
+      "end": 148,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_03_det_012",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 149,
+      "end": 155,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 0,
+      "end": 14,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "PHONE_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "PAN_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_04_det_001",
+      "entity_type": "PHONE_NUMBER",
+      "start": 93,
+      "end": 97,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_04_det_002",
+      "entity_type": "PHONE_NUMBER",
+      "start": 98,
+      "end": 101,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_04_det_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 102,
+      "end": 106,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_04_det_004",
+      "entity_type": "PAN_NUMBER",
+      "start": 163,
+      "end": 173,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_04_det_005",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 8,
+      "end": 14,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_04_det_006",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 50,
+      "end": 57,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_04_det_007",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 58,
+      "end": 74,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_04_det_008",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 84,
+      "end": 92,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_04_det_009",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 116,
+      "end": 123,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_04_det_010",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 124,
+      "end": 131,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_04_det_011",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 132,
+      "end": 138,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_05",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "PAN_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_05",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "PHONE_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_05",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "EMAIL_ADDRESS",
+      "start": 0,
+      "end": 31,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 31,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_05_det_001",
+      "entity_type": "PAN_NUMBER",
+      "start": 41,
+      "end": 46,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_05_det_002",
+      "entity_type": "PAN_NUMBER",
+      "start": 47,
+      "end": 51,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_05_det_003",
+      "entity_type": "PAN_NUMBER",
+      "start": 9,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_05_det_004",
+      "entity_type": "PAN_NUMBER",
+      "start": 92,
+      "end": 101,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_05_det_005",
+      "entity_type": "PAN_NUMBER",
+      "start": 11,
+      "end": 12,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_05_det_006",
+      "entity_type": "EMAIL_ADDRESS",
+      "start": 150,
+      "end": 181,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_05_det_007",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 130,
+      "end": 136,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_06",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "IFSC_CODE",
+      "start": 0,
+      "end": 11,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 11,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_06",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 0,
+      "end": 14,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_06",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "PAN_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_06",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_004",
+      "entity_type": "PHONE_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_06_det_001",
+      "entity_type": "IFSC_CODE",
+      "start": 58,
+      "end": 69,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_06_det_002",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 92,
+      "end": 105,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 0,
+      "end": 14,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "PAN_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 0,
+      "end": 15,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 15,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_001",
+      "entity_type": "PHONE_NUMBER",
+      "start": 99,
+      "end": 103,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_002",
+      "entity_type": "PHONE_NUMBER",
+      "start": 104,
+      "end": 108,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 109,
+      "end": 113,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_004",
+      "entity_type": "PAN_NUMBER",
+      "start": 129,
+      "end": 139,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_005",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 11,
+      "end": 13,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_006",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 14,
+      "end": 17,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_007",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 65,
+      "end": 79,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_008",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 61,
+      "end": 64,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_009",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 61,
+      "end": 64,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_010",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 154,
+      "end": 156,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_011",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 157,
+      "end": 162,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_07_det_012",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 163,
+      "end": 167,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 0,
+      "end": 14,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 0,
+      "end": 14,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "IFSC_CODE",
+      "start": 0,
+      "end": 11,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 11,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_004",
+      "entity_type": "PHONE_NUMBER",
+      "start": 0,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_001",
+      "entity_type": "PERSON",
+      "start": 51,
+      "end": 62,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_002",
+      "entity_type": "PERSON",
+      "start": 63,
+      "end": 71,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_003",
+      "entity_type": "PERSON",
+      "start": 72,
+      "end": 79,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_004",
+      "entity_type": "PHONE_NUMBER",
+      "start": 124,
+      "end": 134,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_005",
+      "entity_type": "INFERRED_PERSON",
+      "start": 7,
+      "end": 10,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_006",
+      "entity_type": "INFERRED_PERSON",
+      "start": 11,
+      "end": 14,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_007",
+      "entity_type": "INFERRED_PERSON",
+      "start": 81,
+      "end": 84,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_008",
+      "entity_type": "INFERRED_PERSON",
+      "start": 85,
+      "end": 89,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 100,
+      "end": 107,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_010",
+      "entity_type": "INFERRED_PERSON",
+      "start": 108,
+      "end": 112,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_011",
+      "entity_type": "INFERRED_PERSON",
+      "start": 113,
+      "end": 121,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_012",
+      "entity_type": "INFERRED_PERSON",
+      "start": 140,
+      "end": 145,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_013",
+      "entity_type": "INFERRED_PERSON",
+      "start": 146,
+      "end": 157,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_014",
+      "entity_type": "INFERRED_PERSON",
+      "start": 166,
+      "end": 172,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_scanned_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_scanned_08_det_015",
+      "entity_type": "INFERRED_PERSON",
+      "start": 173,
+      "end": 181,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_01_det_001",
+      "entity_type": "PERSON",
+      "start": 80,
+      "end": 96,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_01_det_002",
+      "entity_type": "PERSON",
+      "start": 97,
+      "end": 103,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_01_det_003",
+      "entity_type": "PERSON",
+      "start": 103,
+      "end": 115,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_01_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 52,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_02_det_001",
+      "entity_type": "PERSON",
+      "start": 0,
+      "end": 11,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_02_det_002",
+      "entity_type": "PERSON",
+      "start": 74,
+      "end": 86,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_02_det_006",
+      "entity_type": "PERSON",
+      "start": 208,
+      "end": 237,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_03",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 204,
+      "end": 216,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 12,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_03_det_001",
+      "entity_type": "PERSON",
+      "start": 90,
+      "end": 112,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_03_det_004",
+      "entity_type": "PHONE_NUMBER",
+      "start": 205,
+      "end": 216,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_03_det_006",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 63,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_04",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 146,
+      "end": 160,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_04_det_001",
+      "entity_type": "PERSON",
+      "start": 107,
+      "end": 122,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_04_det_002",
+      "entity_type": "PERSON",
+      "start": 122,
+      "end": 129,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_04_det_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 148,
+      "end": 160,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_04_det_009",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 0,
+      "end": 61,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_05",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 122,
+      "end": 136,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_05_det_001",
+      "entity_type": "PERSON",
+      "start": 77,
+      "end": 94,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_05_det_002",
+      "entity_type": "PHONE_NUMBER",
+      "start": 122,
+      "end": 136,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_05_det_007",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 59,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_06",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 130,
+      "end": 144,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_06_det_001",
+      "entity_type": "PERSON",
+      "start": 90,
+      "end": 102,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_06_det_002",
+      "entity_type": "PERSON",
+      "start": 103,
+      "end": 114,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_06_det_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 130,
+      "end": 144,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_06_det_007",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 54,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_07",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 144,
+      "end": 158,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_07_det_001",
+      "entity_type": "PERSON",
+      "start": 96,
+      "end": 112,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_07_det_002",
+      "entity_type": "PHONE_NUMBER",
+      "start": 144,
+      "end": 158,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_07_det_006",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 68,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_08",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 145,
+      "end": 159,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_08_det_001",
+      "entity_type": "PERSON",
+      "start": 98,
+      "end": 117,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_08_det_002",
+      "entity_type": "PHONE_NUMBER",
+      "start": 145,
+      "end": 159,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_bilingual_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_bilingual_08_det_006",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 64,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_004",
+      "entity_type": "IFSC_CODE",
+      "start": 198,
+      "end": 209,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 11,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_007",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 248,
+      "end": 258,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_011",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 309,
+      "end": 319,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_001",
+      "entity_type": "DATE_TIME",
+      "start": 65,
+      "end": 75,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_002",
+      "entity_type": "PERSON",
+      "start": 78,
+      "end": 93,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_003",
+      "entity_type": "PERSON",
+      "start": 123,
+      "end": 134,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_004",
+      "entity_type": "PERSON",
+      "start": 149,
+      "end": 160,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_008",
+      "entity_type": "PAN_NUMBER",
+      "start": 198,
+      "end": 208,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_015",
+      "entity_type": "PERSON",
+      "start": 332,
+      "end": 345,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_016",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 357,
+      "end": 371,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_017",
+      "entity_type": "IFSC_CODE",
+      "start": 383,
+      "end": 394,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_018",
+      "entity_type": "INFERRED_PERSON",
+      "start": 116,
+      "end": 122,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_019",
+      "entity_type": "INFERRED_PERSON",
+      "start": 346,
+      "end": 356,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_020",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 52,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_021",
+      "entity_type": "INFERRED_PERSON",
+      "start": 107,
+      "end": 115,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_022",
+      "entity_type": "INFERRED_PERSON",
+      "start": 210,
+      "end": 221,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_023",
+      "entity_type": "INFERRED_PERSON",
+      "start": 271,
+      "end": 282,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_01_det_024",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 144,
+      "end": 148,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_02_det_001",
+      "entity_type": "PERSON",
+      "start": 24,
+      "end": 33,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_02_det_002",
+      "entity_type": "PAN_NUMBER",
+      "start": 69,
+      "end": 79,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_02_det_003",
+      "entity_type": "DATE_TIME",
+      "start": 98,
+      "end": 107,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_02_det_005",
+      "entity_type": "PERSON",
+      "start": 207,
+      "end": 218,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_02_det_009",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 122,
+      "end": 125,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 197,
+      "end": 207,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_004",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 232,
+      "end": 244,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 12,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_006",
+      "entity_type": "PHONE_NUMBER",
+      "start": 257,
+      "end": 267,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_03_det_001",
+      "entity_type": "DATE_OF_BIRTH",
+      "start": 60,
+      "end": 70,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_03_det_002",
+      "entity_type": "PERSON",
+      "start": 155,
+      "end": 162,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_03_det_005",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 197,
+      "end": 207,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_03_det_006",
+      "entity_type": "PERSON",
+      "start": 208,
+      "end": 222,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_03_det_007",
+      "entity_type": "DATE_TIME",
+      "start": 223,
+      "end": 231,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_03_det_009",
+      "entity_type": "PERSON",
+      "start": 268,
+      "end": 282,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_03_det_010",
+      "entity_type": "PAN_NUMBER",
+      "start": 305,
+      "end": 315,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_03_det_011",
+      "entity_type": "INFERRED_DATE_OF_BIRTH",
+      "start": 99,
+      "end": 112,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_03_det_012",
+      "entity_type": "INFERRED_IFSC_CODE",
+      "start": 131,
+      "end": 140,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_004",
+      "entity_type": "IFSC_CODE",
+      "start": 198,
+      "end": 209,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 11,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_007",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 254,
+      "end": 264,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_001",
+      "entity_type": "DATE_TIME",
+      "start": 65,
+      "end": 75,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_002",
+      "entity_type": "PERSON",
+      "start": 108,
+      "end": 119,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_003",
+      "entity_type": "PERSON",
+      "start": 144,
+      "end": 160,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_007",
+      "entity_type": "PAN_NUMBER",
+      "start": 198,
+      "end": 208,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_008",
+      "entity_type": "PERSON",
+      "start": 210,
+      "end": 227,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_012",
+      "entity_type": "PERSON",
+      "start": 277,
+      "end": 289,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_013",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 290,
+      "end": 304,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_014",
+      "entity_type": "PAN_NUMBER",
+      "start": 305,
+      "end": 315,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_015",
+      "entity_type": "IFSC_CODE",
+      "start": 327,
+      "end": 338,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_016",
+      "entity_type": "INFERRED_PERSON",
+      "start": 96,
+      "end": 107,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_017",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 0,
+      "end": 64,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_018",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 120,
+      "end": 123,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_04_det_019",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 139,
+      "end": 143,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 180,
+      "end": 194,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 232,
+      "end": 246,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_001",
+      "entity_type": "IFSC_CODE",
+      "start": 81,
+      "end": 92,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_002",
+      "entity_type": "PERSON",
+      "start": 129,
+      "end": 140,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_004",
+      "entity_type": "PHONE_NUMBER",
+      "start": 227,
+      "end": 232,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_005",
+      "entity_type": "PHONE_NUMBER",
+      "start": 232,
+      "end": 241,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_007",
+      "entity_type": "PHONE_NUMBER",
+      "start": 279,
+      "end": 284,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_008",
+      "entity_type": "PHONE_NUMBER",
+      "start": 284,
+      "end": 293,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_009",
+      "entity_type": "DATE_OF_BIRTH",
+      "start": 299,
+      "end": 309,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_010",
+      "entity_type": "INFERRED_IFSC_CODE",
+      "start": 180,
+      "end": 194,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_011",
+      "entity_type": "INFERRED_DATE_OF_BIRTH",
+      "start": 0,
+      "end": 59,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_012",
+      "entity_type": "INFERRED_DATE_OF_BIRTH",
+      "start": 141,
+      "end": 144,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_013",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 118,
+      "end": 128,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_05_det_014",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 167,
+      "end": 179,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 229,
+      "end": 243,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_006",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 297,
+      "end": 311,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_001",
+      "entity_type": "DATE_OF_BIRTH",
+      "start": 105,
+      "end": 115,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_002",
+      "entity_type": "PERSON",
+      "start": 161,
+      "end": 172,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_003",
+      "entity_type": "IN_VEHICLE_REG",
+      "start": 173,
+      "end": 185,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_006",
+      "entity_type": "PHONE_NUMBER",
+      "start": 229,
+      "end": 243,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_007",
+      "entity_type": "IN_VEHICLE_REG",
+      "start": 244,
+      "end": 256,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_008",
+      "entity_type": "PERSON",
+      "start": 257,
+      "end": 269,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_011",
+      "entity_type": "IN_VEHICLE_REG",
+      "start": 312,
+      "end": 324,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_012",
+      "entity_type": "PERSON",
+      "start": 325,
+      "end": 341,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_013",
+      "entity_type": "PHONE_NUMBER",
+      "start": 342,
+      "end": 357,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_014",
+      "entity_type": "PAN_NUMBER",
+      "start": 358,
+      "end": 368,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_015",
+      "entity_type": "PHONE_NUMBER",
+      "start": 369,
+      "end": 383,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_016",
+      "entity_type": "INFERRED_DATE_OF_BIRTH",
+      "start": 0,
+      "end": 51,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_017",
+      "entity_type": "INFERRED_DATE_OF_BIRTH",
+      "start": 139,
+      "end": 151,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_018",
+      "entity_type": "INFERRED_PERSON",
+      "start": 297,
+      "end": 311,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_019",
+      "entity_type": "INFERRED_IN_VEHICLE_REG",
+      "start": 116,
+      "end": 126,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_020",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 152,
+      "end": 160,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_021",
+      "entity_type": "INFERRED_PERSON",
+      "start": 127,
+      "end": 138,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_06",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_06_det_022",
+      "entity_type": "INFERRED_PERSON",
+      "start": 186,
+      "end": 201,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_07",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "PHONE_NUMBER",
+      "start": 199,
+      "end": 209,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_07",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_005",
+      "entity_type": "PHONE_NUMBER",
+      "start": 259,
+      "end": 269,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 10,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_07_det_001",
+      "entity_type": "PERSON",
+      "start": 146,
+      "end": 157,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_07_det_004",
+      "entity_type": "PERSON",
+      "start": 234,
+      "end": 247,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_07_det_007",
+      "entity_type": "DATE_OF_BIRTH",
+      "start": 306,
+      "end": 316,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_07_det_008",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 328,
+      "end": 342,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_07_det_009",
+      "entity_type": "INFERRED_DATE_OF_BIRTH",
+      "start": 0,
+      "end": 55,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_07_det_010",
+      "entity_type": "INFERRED_DATE_OF_BIRTH",
+      "start": 135,
+      "end": 138,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_08",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_006",
+      "entity_type": "IFSC_CODE",
+      "start": 309,
+      "end": 320,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 11,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_a_table_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_08_det_001",
+      "entity_type": "PAN_NUMBER",
+      "start": 24,
+      "end": 36,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_08_det_002",
+      "entity_type": "DATE_OF_BIRTH",
+      "start": 100,
+      "end": 110,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_08_det_004",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 186,
+      "end": 202,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_08_det_009",
+      "entity_type": "CREDIT_CARD",
+      "start": 289,
+      "end": 305,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_08_det_010",
+      "entity_type": "PAN_NUMBER",
+      "start": 309,
+      "end": 319,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_08_det_011",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 122,
+      "end": 132,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_08_det_012",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 238,
+      "end": 254,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_08_det_013",
+      "entity_type": "INFERRED_PAN_NUMBER",
+      "start": 118,
+      "end": 121,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_a_table_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_a_table_08_det_014",
+      "entity_type": "INFERRED_IFSC_CODE",
+      "start": 149,
+      "end": 165,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_01",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 211,
+      "end": 225,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_b_public_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_01_det_001",
+      "entity_type": "PERSON",
+      "start": 129,
+      "end": 140,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_01_det_003",
+      "entity_type": "PHONE_NUMBER",
+      "start": 211,
+      "end": 225,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_01_det_007",
+      "entity_type": "INFERRED_PERSON",
+      "start": 51,
+      "end": 85,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_01_det_008",
+      "entity_type": "INFERRED_PERSON",
+      "start": 86,
+      "end": 116,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_01_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 141,
+      "end": 163,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_01_det_010",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 0,
+      "end": 50,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_02",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 185,
+      "end": 199,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_b_public_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_02_det_001",
+      "entity_type": "PERSON",
+      "start": 98,
+      "end": 116,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_02_det_003",
+      "entity_type": "PERSON",
+      "start": 160,
+      "end": 177,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_02_det_004",
+      "entity_type": "PHONE_NUMBER",
+      "start": 185,
+      "end": 199,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_02_det_010",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 50,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_02_det_011",
+      "entity_type": "INFERRED_PERSON",
+      "start": 51,
+      "end": 79,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_03_det_001",
+      "entity_type": "PERSON",
+      "start": 114,
+      "end": 128,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_03_det_004",
+      "entity_type": "PERSON",
+      "start": 206,
+      "end": 209,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_03_det_005",
+      "entity_type": "PAN_NUMBER",
+      "start": 211,
+      "end": 221,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_03_det_008",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 52,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_03_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 53,
+      "end": 95,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_04_det_001",
+      "entity_type": "GST_NUMBER",
+      "start": 95,
+      "end": 110,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_04_det_002",
+      "entity_type": "PERSON",
+      "start": 178,
+      "end": 192,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_04_det_006",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 44,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_04_det_007",
+      "entity_type": "INFERRED_PERSON",
+      "start": 45,
+      "end": 87,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_04_det_008",
+      "entity_type": "INFERRED_PERSON",
+      "start": 111,
+      "end": 155,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_05",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 189,
+      "end": 203,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_b_public_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_05_det_001",
+      "entity_type": "PERSON",
+      "start": 111,
+      "end": 133,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_05_det_003",
+      "entity_type": "PERSON",
+      "start": 171,
+      "end": 187,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_05_det_004",
+      "entity_type": "PHONE_NUMBER",
+      "start": 189,
+      "end": 203,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_05_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 50,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_public_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_public_05_det_010",
+      "entity_type": "INFERRED_PERSON",
+      "start": 51,
+      "end": 89,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_01",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_002",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 175,
+      "end": 189,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_01_det_001",
+      "entity_type": "PHONE_NUMBER",
+      "start": 76,
+      "end": 85,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_01_det_002",
+      "entity_type": "PERSON",
+      "start": 105,
+      "end": 124,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_01_det_004",
+      "entity_type": "PERSON",
+      "start": 151,
+      "end": 173,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_01_det_005",
+      "entity_type": "PHONE_NUMBER",
+      "start": 175,
+      "end": 189,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_01_det_011",
+      "entity_type": "INFERRED_PHONE_NUMBER",
+      "start": 0,
+      "end": 47,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_02",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_003",
+      "entity_type": "PASSPORT_NUMBER",
+      "start": 192,
+      "end": 200,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 8,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_02_det_001",
+      "entity_type": "PERSON",
+      "start": 102,
+      "end": 115,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_02_det_002",
+      "entity_type": "PERSON",
+      "start": 115,
+      "end": 123,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_02_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 45,
+      "end": 85,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_02_det_010",
+      "entity_type": "INFERRED_PERSON",
+      "start": 175,
+      "end": 200,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_02_det_011",
+      "entity_type": "INFERRED_AADHAAR_NUMBER",
+      "start": 0,
+      "end": 44,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_03",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "AADHAAR_NUMBER",
+      "start": 140,
+      "end": 154,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 14,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_03_det_001",
+      "entity_type": "PERSON",
+      "start": 105,
+      "end": 121,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_03_det_002",
+      "entity_type": "PHONE_NUMBER",
+      "start": 140,
+      "end": 154,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_03_det_007",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 52,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_03_det_008",
+      "entity_type": "INFERRED_PERSON",
+      "start": 53,
+      "end": 92,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_04",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_001",
+      "entity_type": "PASSPORT_NUMBER",
+      "start": 100,
+      "end": 108,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 8,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_04",
+      "error_type": "FALSE_NEGATIVE",
+      "entity_id": "ent_005",
+      "entity_type": "BANK_ACCOUNT",
+      "start": 237,
+      "end": 250,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "residual_characters": 13,
+      "incomplete_span": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_04_det_001",
+      "entity_type": "PERSON",
+      "start": 62,
+      "end": 75,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_04_det_005",
+      "entity_type": "CREDIT_CARD",
+      "start": 237,
+      "end": 250,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_04_det_008",
+      "entity_type": "INFERRED_PERSON",
+      "start": 0,
+      "end": 50,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_04_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 76,
+      "end": 108,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_05_det_001",
+      "entity_type": "PERSON",
+      "start": 101,
+      "end": 113,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_05_det_002",
+      "entity_type": "PERSON",
+      "start": 114,
+      "end": 125,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_mock_kyc_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_mock_kyc_05_det_009",
+      "entity_type": "INFERRED_PERSON",
+      "start": 45,
+      "end": 81,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_01_det_001",
+      "entity_type": "DATE_OF_BIRTH",
+      "start": 90,
+      "end": 100,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_01_det_002",
+      "entity_type": "PERSON",
+      "start": 216,
+      "end": 229,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_01",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_01_det_003",
+      "entity_type": "PERSON",
+      "start": 320,
+      "end": 331,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_02_det_001",
+      "entity_type": "DATE_TIME",
+      "start": 43,
+      "end": 50,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_02",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_02_det_002",
+      "entity_type": "DATE_TIME",
+      "start": 359,
+      "end": 367,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_03",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_03_det_001",
+      "entity_type": "DATE_TIME",
+      "start": 142,
+      "end": 148,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_04",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_04_det_001",
+      "entity_type": "PHONE_NUMBER",
+      "start": 110,
+      "end": 117,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_05_det_001",
+      "entity_type": "DATE_TIME",
+      "start": 101,
+      "end": 112,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_05_det_002",
+      "entity_type": "PERSON",
+      "start": 122,
+      "end": 126,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_05",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_05_det_003",
+      "entity_type": "PAN_NUMBER",
+      "start": 192,
+      "end": 205,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_07",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_07_det_001",
+      "entity_type": "DATE_TIME",
+      "start": 350,
+      "end": 358,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_08_det_001",
+      "entity_type": "DATE_TIME",
+      "start": 163,
+      "end": 170,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_08_det_002",
+      "entity_type": "DATE_TIME",
+      "start": 236,
+      "end": 244,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_08_det_003",
+      "entity_type": "DATE_TIME",
+      "start": 308,
+      "end": 316,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    },
+    {
+      "doc_id": "tier_b_hard_neg_08",
+      "error_type": "FALSE_POSITIVE",
+      "entity_id": "tier_b_hard_neg_08_det_004",
+      "entity_type": "DATE_TIME",
+      "start": 236,
+      "end": 244,
+      "value": "[REDACTED_BY_EVALUATOR]",
+      "is_duplicate": false
+    }
+  ]
+}

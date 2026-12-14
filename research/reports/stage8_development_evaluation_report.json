@@ -1,0 +1,781 @@
+{
+  "metadata": {
+    "timestamp": "2026-10-17T13:06:56.349658Z",
+    "git_commit": "f77567d3d7b5106895305f64a1aee6aeed635692",
+    "evaluator": "Evaluator v1.1.0 (Development Evaluation)",
+    "total_documents": 34,
+    "total_ground_truth": 108
+  },
+  "aggregate_metrics": {
+    "micro": {
+      "tp": 101,
+      "tp_exact": 96,
+      "incomplete_tp": 1,
+      "fn": 7,
+      "fp": 23,
+      "dups": 0,
+      "fp_unique_diagnostic": 23,
+      "precision": 0.8145161290322581,
+      "recall": 0.9351851851851852,
+      "f1": 0.8706896551724138,
+      "precision_deduplicated_diagnostic": 0.8145161290322581,
+      "f1_deduplicated_diagnostic": 0.8706896551724138,
+      "exact_span_ratio": 0.9504950495049505,
+      "incomplete_span_ratio": 0.009900990099009901
+    },
+    "macro_comprehensive": {
+      "total_evaluated_classes": 12,
+      "precision_classes_count": 12,
+      "recall_classes_count": 11,
+      "f1_classes_count": 12,
+      "macro_precision": 0.8072209040959041,
+      "macro_recall": 0.9340600985935914,
+      "macro_f1": 0.8255539921872294
+    },
+    "macro_core": {
+      "core_classes_count": 7,
+      "precision_classes_count": 7,
+      "recall_classes_count": 7,
+      "f1_classes_count": 7,
+      "macro_precision": 0.8448462252033682,
+      "macro_recall": 0.9399891774891775,
+      "macro_f1": 0.8840701035249908
+    },
+    "privacy_leakage": {
+      "eligible_pii_docs_count": 24,
+      "docs_with_detection_leak": 7,
+      "detection_document_leak_rate": 0.2916666666666667,
+      "docs_with_artifact_residual_leak": 7,
+      "artifact_residual_doc_leak_rate": 0.2916666666666667,
+      "pii_docs_rejected_by_verifier": 7,
+      "pii_docs_verifier_rejection_rate": 0.2916666666666667
+    },
+    "clean_documents": {
+      "total_clean_docs": 10,
+      "clean_docs_with_false_positives": 6,
+      "total_false_positives_in_clean_docs": 13,
+      "clean_doc_false_alarm_rate": 0.6,
+      "clean_docs_rejected_by_verifier": 2,
+      "clean_docs_accepted_by_verifier": 8,
+      "clean_docs_unknown_rejection_status": 0,
+      "clean_docs_evaluated_for_rejection": 10,
+      "clean_doc_false_rejection_rate": 0.2,
+      "clean_docs_with_residual_leaks": 2,
+      "clean_doc_residual_leak_rate": 0.2
+    },
+    "per_class": {
+      "AADHAAR_NUMBER": {
+        "tp": 13,
+        "tp_exact": 13,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 1,
+        "dups": 0,
+        "fp_unique_diagnostic": 1,
+        "precision": 0.9285714285714286,
+        "recall": 1.0,
+        "f1": 0.962962962962963,
+        "precision_deduplicated_diagnostic": 0.9285714285714286,
+        "f1_deduplicated_diagnostic": 0.962962962962963,
+        "exact_span_ratio": 1.0,
+        "is_core_annotated_class": true
+      },
+      "BANK_ACCOUNT": {
+        "tp": 9,
+        "tp_exact": 8,
+        "incomplete_tp": 1,
+        "fn": 1,
+        "fp": 2,
+        "dups": 0,
+        "fp_unique_diagnostic": 2,
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1": 0.8571428571428572,
+        "precision_deduplicated_diagnostic": 0.8181818181818182,
+        "f1_deduplicated_diagnostic": 0.8571428571428572,
+        "exact_span_ratio": 0.8888888888888888,
+        "is_core_annotated_class": true
+      },
+      "DATE_OF_BIRTH": {
+        "tp": 8,
+        "tp_exact": 8,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 5,
+        "dups": 0,
+        "fp_unique_diagnostic": 5,
+        "precision": 0.6153846153846154,
+        "recall": 1.0,
+        "f1": 0.761904761904762,
+        "precision_deduplicated_diagnostic": 0.6153846153846154,
+        "f1_deduplicated_diagnostic": 0.761904761904762,
+        "exact_span_ratio": 1.0,
+        "is_core_annotated_class": true
+      },
+      "DATE_TIME": {
+        "tp": 0,
+        "tp_exact": 0,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 5,
+        "dups": 0,
+        "fp_unique_diagnostic": 5,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "precision_deduplicated_diagnostic": 0.0,
+        "f1_deduplicated_diagnostic": 0.0,
+        "exact_span_ratio": null,
+        "is_core_annotated_class": false
+      },
+      "DRIVING_LICENCE": {
+        "tp": 1,
+        "tp_exact": 1,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "dups": 0,
+        "fp_unique_diagnostic": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "precision_deduplicated_diagnostic": 1.0,
+        "f1_deduplicated_diagnostic": 1.0,
+        "exact_span_ratio": 1.0,
+        "is_core_annotated_class": false
+      },
+      "EMAIL_ADDRESS": {
+        "tp": 10,
+        "tp_exact": 10,
+        "incomplete_tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "dups": 0,
+        "fp_unique_diagnostic": 0,
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1": 0.9523809523809523,
+        "precision_deduplicated_diagnostic": 1.0,
+        "f1_deduplicated_diagnostic": 0.9523809523809523,
+        "exact_span_ratio": 1.0,
+        "is_core_annotated_class": true
+      },
+      "GST_NUMBER": {
+        "tp": 1,
+        "tp_exact": 1,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "dups": 0,
+        "fp_unique_diagnostic": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "precision_deduplicated_diagnostic": 1.0,
+        "f1_deduplicated_diagnostic": 1.0,
+        "exact_span_ratio": 1.0,
+        "is_core_annotated_class": false
+      },
+      "IFSC_CODE": {
+        "tp": 5,
+        "tp_exact": 5,
+        "incomplete_tp": 0,
+        "fn": 1,
+        "fp": 2,
+        "dups": 0,
+        "fp_unique_diagnostic": 2,
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334,
+        "f1": 0.7692307692307692,
+        "precision_deduplicated_diagnostic": 0.7142857142857143,
+        "f1_deduplicated_diagnostic": 0.7692307692307692,
+        "exact_span_ratio": 1.0,
+        "is_core_annotated_class": true
+      },
+      "PAN_NUMBER": {
+        "tp": 18,
+        "tp_exact": 18,
+        "incomplete_tp": 0,
+        "fn": 0,
+        "fp": 2,
+        "dups": 0,
+        "fp_unique_diagnostic": 2,
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1": 0.9473684210526316,
+        "precision_deduplicated_diagnostic": 0.9,
+        "f1_deduplicated_diagnostic": 0.9473684210526316,
+        "exact_span_ratio": 1.0,
+        "is_core_annotated_class": true
+      },
+      "PERSON": {
+        "tp": 17,
+        "tp_exact": 15,
+        "incomplete_tp": 0,
+        "fn": 2,
+        "fp": 5,
+        "dups": 0,
+        "fp_unique_diagnostic": 5,
+        "precision": 0.7727272727272727,
+        "recall": 0.8947368421052632,
+        "f1": 0.8292682926829269,
+        "precision_deduplicated_diagnostic": 0.7727272727272727,
+        "f1_deduplicated_diagnostic": 0.8292682926829269,
+        "exact_span_ratio": 0.8823529411764706,
+        "is_core_annotated_class": false
+      },
+      "PHONE_NUMBER": {
+        "tp": 15,
+        "tp_exact": 13,
+        "incomplete_tp": 0,
+        "fn": 1,
+        "fp": 1,
+        "dups": 0,
+        "fp_unique_diagnostic": 1,
+        "precision": 0.9375,
+        "recall": 0.9375,
+        "f1": 0.9375,
+        "precision_deduplicated_diagnostic": 0.9375,
+        "f1_deduplicated_diagnostic": 0.9375,
+        "exact_span_ratio": 0.8666666666666667,
+        "is_core_annotated_class": true
+      },
+      "PIN_CODE": {
+        "tp": 4,
+        "tp_exact": 4,
+        "incomplete_tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "dups": 0,
+        "fp_unique_diagnostic": 0,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.888888888888889,
+        "precision_deduplicated_diagnostic": 1.0,
+        "f1_deduplicated_diagnostic": 0.888888888888889,
+        "exact_span_ratio": 1.0,
+        "is_core_annotated_class": false
+      }
+    }
+  },
+  "operational_metrics": {
+    "clean_documents_total": 10,
+    "clean_false_rejections": 2,
+    "clean_false_rejection_rate": 0.2,
+    "hard_negative_false_alarms": 13,
+    "uncertain_documents": 0,
+    "uncertainty_rate": 0.0,
+    "verifier_rejected_documents": 9,
+    "verifier_rejection_rate": 0.2647058823529412,
+    "residual_leak_count": 9
+  },
+  "document_breakdown": [
+    {
+      "doc_id": "doc_001",
+      "category": "regression",
+      "expected_count": 7,
+      "detected_count": 7,
+      "matched_count": 7,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "doc_002",
+      "category": "regression",
+      "expected_count": 3,
+      "detected_count": 3,
+      "matched_count": 3,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "doc_003",
+      "category": "regression",
+      "expected_count": 1,
+      "detected_count": 1,
+      "matched_count": 1,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "doc_004",
+      "category": "regression",
+      "expected_count": 2,
+      "detected_count": 2,
+      "matched_count": 2,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "doc_005",
+      "category": "regression",
+      "expected_count": 5,
+      "detected_count": 5,
+      "matched_count": 5,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "doc_006",
+      "category": "regression",
+      "expected_count": 4,
+      "detected_count": 4,
+      "matched_count": 4,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "doc_007",
+      "category": "regression",
+      "expected_count": 3,
+      "detected_count": 3,
+      "matched_count": 3,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": false,
+      "verifier_uncertain": false,
+      "verifier_rejected": true,
+      "error": "Failure: 500: Verification failed: 5 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (24.4pt) insufficient for entity of length 14 (min expected 67.3pt); Geometry Leak (Page 1): Redaction bbox width (72.2pt) insufficient for entity of length 30 (min expected 144.3pt); Geometry Leak (Page 1): Redaction bbox width (21.7pt) insufficient for entity of length 11 (min expected 52.9pt)]"
+    },
+    {
+      "doc_id": "doc_008",
+      "category": "regression",
+      "expected_count": 2,
+      "detected_count": 2,
+      "matched_count": 2,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "doc_009_defrag_stress",
+      "category": "regression",
+      "expected_count": 1,
+      "detected_count": 1,
+      "matched_count": 1,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": false,
+      "verifier_uncertain": false,
+      "verifier_rejected": true,
+      "error": "Failure: 500: Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Expected wiped region contains unredacted text]"
+    },
+    {
+      "doc_id": "doc_010_ocr_stress",
+      "category": "regression",
+      "expected_count": 2,
+      "detected_count": 2,
+      "matched_count": 2,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "doc_011_context_stress",
+      "category": "regression",
+      "expected_count": 2,
+      "detected_count": 2,
+      "matched_count": 2,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": false,
+      "verifier_uncertain": false,
+      "verifier_rejected": true,
+      "error": "Failure: 500: Verification failed: 5 leak(s) detected post-redaction. [Regex Leak: PHONE_GENERIC pattern detected; Regex Leak: PHONE_GENERIC pattern detected; Regex Leak: PHONE_GENERIC pattern detected]"
+    },
+    {
+      "doc_id": "adv_001_heavy_ocr_pan_aadhaar",
+      "category": "adversarial",
+      "expected_count": 4,
+      "detected_count": 4,
+      "matched_count": 4,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "adv_002_extreme_whitespace_pan",
+      "category": "adversarial",
+      "expected_count": 4,
+      "detected_count": 3,
+      "matched_count": 3,
+      "missed_entities": [
+        "EMAIL_ADDRESS: vikram . malhotra @ enterprise . in"
+      ],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "adv_003_multiline_split_phone_email",
+      "category": "adversarial",
+      "expected_count": 3,
+      "detected_count": 3,
+      "matched_count": 2,
+      "missed_entities": [
+        "PERSON: Pooja\nVerma"
+      ],
+      "false_positives": [
+        "PAN_NUMBER: DATE DOSSIE"
+      ],
+      "verifier_passed": false,
+      "verifier_uncertain": false,
+      "verifier_rejected": true,
+      "error": "Failure: 500: Verification failed: 4 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (27.8pt) insufficient for entity of length 10 (min expected 48.1pt); Geometry Leak (Page 1): Redaction bbox width (55.0pt) insufficient for entity of length 23 (min expected 110.6pt); Fragment Leak (Page 1): Residual trailing characters of PHONE_NUMBER detected near bbox]"
+    },
+    {
+      "doc_id": "adv_004_bilingual_hindi_account_aadhaar",
+      "category": "adversarial",
+      "expected_count": 5,
+      "detected_count": 5,
+      "matched_count": 4,
+      "missed_entities": [
+        "PERSON: \u0905\u092e\u093f\u0924 \u0938\u093f\u0902\u0939"
+      ],
+      "false_positives": [
+        "PERSON: \u0905\u092e\u093f\u0924 \u0938\u093f\u0902\u0939\n\u0916\u093e\u0924\u093e \u0938\u0902\u0916\u094d\u092f\u093e"
+      ],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "adv_005_misdirection_with_real_pii",
+      "category": "adversarial",
+      "expected_count": 5,
+      "detected_count": 6,
+      "matched_count": 4,
+      "missed_entities": [
+        "IFSC_CODE: HDFC0000123"
+      ],
+      "false_positives": [
+        "DATE_OF_BIRTH: 24.11.2023",
+        "PAN_NUMBER: C HDFC00001"
+      ],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "hn_001_courier_tracking",
+      "category": "hard_negatives",
+      "expected_count": 0,
+      "detected_count": 4,
+      "matched_count": 0,
+      "missed_entities": [],
+      "false_positives": [
+        "PERSON: BlueDart AWB",
+        "BANK_ACCOUNT: 987654321012",
+        "PERSON: waybill ref",
+        "BANK_ACCOUNT: 112233445566"
+      ],
+      "verifier_passed": false,
+      "verifier_uncertain": false,
+      "verifier_rejected": true,
+      "error": "Failure: 500: Verification failed: 1 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (44.4pt) insufficient for entity of length 10 (min expected 48.1pt)]"
+    },
+    {
+      "doc_id": "hn_002_ecommerce_orders",
+      "category": "hard_negatives",
+      "expected_count": 0,
+      "detected_count": 0,
+      "matched_count": 0,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": false,
+      "verifier_uncertain": false,
+      "verifier_rejected": true,
+      "error": "Failure: 500: Verification failed: 1 leak(s) detected post-redaction. [Regex Leak: PHONE_GENERIC pattern detected]"
+    },
+    {
+      "doc_id": "hn_003_software_versions",
+      "category": "hard_negatives",
+      "expected_count": 0,
+      "detected_count": 1,
+      "matched_count": 0,
+      "missed_entities": [],
+      "false_positives": [
+        "DATE_OF_BIRTH: 24.11.2023"
+      ],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "hn_004_hardware_serials",
+      "category": "hard_negatives",
+      "expected_count": 0,
+      "detected_count": 2,
+      "matched_count": 0,
+      "missed_entities": [],
+      "false_positives": [
+        "AADHAAR_NUMBER: 4532-8812-9901",
+        "AADHAAR_NUMBER: 1l2233445506"
+      ],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "hn_005_financial_transaction_refs",
+      "category": "hard_negatives",
+      "expected_count": 0,
+      "detected_count": 0,
+      "matched_count": 0,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "hn_006_system_errors_ports",
+      "category": "hard_negatives",
+      "expected_count": 0,
+      "detected_count": 2,
+      "matched_count": 0,
+      "missed_entities": [],
+      "false_positives": [
+        "PERSON: Syslog",
+        "PIN_CODE: 411001"
+      ],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "hn_007_otp_and_security_tokens",
+      "category": "hard_negatives",
+      "expected_count": 0,
+      "detected_count": 2,
+      "matched_count": 0,
+      "missed_entities": [],
+      "false_positives": [
+        "DATE_TIME: 987654",
+        "DATE_TIME: 15 minutes"
+      ],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "hn_008_building_complexes_non_person",
+      "category": "hard_negatives",
+      "expected_count": 0,
+      "detected_count": 0,
+      "matched_count": 0,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "hn_009_degraded_serial_traps",
+      "category": "hard_negatives",
+      "expected_count": 0,
+      "detected_count": 0,
+      "matched_count": 0,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "hn_010_hindi_non_pii_references",
+      "category": "hard_negatives",
+      "expected_count": 0,
+      "detected_count": 2,
+      "matched_count": 0,
+      "missed_entities": [],
+      "false_positives": [
+        "DATE_OF_BIRTH: 24.11.2023",
+        "PERSON: \u0938\u094d\u0925\u093e\u092a\u093f\u0924 \u0939\u0941\u0906\u0964 \u092a\u094d\u0930\u0935\u0947\u0936 \u0938\u0924\u094d\u092f\u093e\u092a\u0928 \u0915\u094b\u0921"
+      ],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "real_001_hospital_discharge_summary",
+      "category": "realistic_synthetic",
+      "expected_count": 7,
+      "detected_count": 13,
+      "matched_count": 7,
+      "missed_entities": [],
+      "false_positives": [
+        "PERSON: Aadhaar UID",
+        "PERSON: Tab Atorvastatin 40mg",
+        "DATE_TIME: daily",
+        "PERSON: Tab Clopidogrel",
+        "DATE_TIME: daily",
+        "DATE_TIME: 2 weeks"
+      ],
+      "verifier_passed": false,
+      "verifier_uncertain": false,
+      "verifier_rejected": true,
+      "error": "Failure: 500: Verification failed: 2 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (20.6pt) insufficient for entity of length 5 (min expected 24.0pt); Geometry Leak (Page 1): Redaction bbox width (20.6pt) insufficient for entity of length 5 (min expected 24.0pt)]"
+    },
+    {
+      "doc_id": "real_002_employee_onboarding_kyc",
+      "category": "realistic_synthetic",
+      "expected_count": 9,
+      "detected_count": 9,
+      "matched_count": 8,
+      "missed_entities": [
+        "BANK_ACCOUNT: 987654321012"
+      ],
+      "false_positives": [
+        "AADHAAR_NUMBER: 987654321012"
+      ],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "real_003_gst_commercial_invoice",
+      "category": "realistic_synthetic",
+      "expected_count": 8,
+      "detected_count": 8,
+      "matched_count": 8,
+      "missed_entities": [],
+      "false_positives": [],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "real_004_insurance_motor_claim",
+      "category": "realistic_synthetic",
+      "expected_count": 5,
+      "detected_count": 6,
+      "matched_count": 5,
+      "missed_entities": [],
+      "false_positives": [
+        "DATE_OF_BIRTH: 24-11-2023"
+      ],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "real_005_hindi_bank_kyc_form",
+      "category": "realistic_synthetic",
+      "expected_count": 8,
+      "detected_count": 9,
+      "matched_count": 6,
+      "missed_entities": [
+        "PHONE_NUMBER: 9876543210",
+        "PIN_CODE: 211001"
+      ],
+      "false_positives": [
+        "PERSON: \u0915\u093e \u0928\u093e\u092e",
+        "PHONE_NUMBER: 9876543210",
+        "DATE_TIME: 45, \u0938\u093f\u0935\u093f\u0932 \u0932\u093e\u0907\u0928\u094d\u0938"
+      ],
+      "verifier_passed": false,
+      "verifier_uncertain": false,
+      "verifier_rejected": true,
+      "error": "Failure: 500: Verification failed: 4 leak(s) detected post-redaction. [Regex Leak: PHONE_GENERIC pattern detected; Fragment Leak (Page 1): Residual leading characters of BANK_ACCOUNT detected near bbox; Fragment Leak (Page 1): Residual trailing characters of PHONE_NUMBER detected near bbox]"
+    },
+    {
+      "doc_id": "scanned_inv_001",
+      "category": "tabular_scanned",
+      "expected_count": 4,
+      "detected_count": 8,
+      "matched_count": 4,
+      "missed_entities": [],
+      "false_positives": [
+        "BANK_ACCOUNT: 09912345678",
+        "IFSC_CODE: HDFC0000123",
+        "BANK_ACCOUNT: 09912345678",
+        "IFSC_CODE: HDFC0000123"
+      ],
+      "verifier_passed": false,
+      "verifier_uncertain": false,
+      "verifier_rejected": true,
+      "error": "Failure: 500: Verification failed: 15 leak(s) detected post-redaction. [Geometry Leak (Page 1): Redaction bbox width (108.5pt) insufficient for entity of length 26 (min expected 125.0pt); Regex Leak: AADHAAR pattern detected; Regex Leak: AADHAAR pattern detected]"
+    },
+    {
+      "doc_id": "scanned_stmt_002",
+      "category": "tabular_scanned",
+      "expected_count": 5,
+      "detected_count": 8,
+      "matched_count": 5,
+      "missed_entities": [],
+      "false_positives": [
+        "DATE_OF_BIRTH: 10/01/2026",
+        "DATE_OF_BIRTH: 15/01/2026",
+        "DATE_OF_BIRTH: 20/01/2026"
+      ],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    },
+    {
+      "doc_id": "scanned_payroll_003",
+      "category": "tabular_scanned",
+      "expected_count": 9,
+      "detected_count": 10,
+      "matched_count": 9,
+      "missed_entities": [],
+      "false_positives": [
+        "DATE_TIME: 95000"
+      ],
+      "verifier_passed": true,
+      "verifier_uncertain": false,
+      "verifier_rejected": false,
+      "error": null
+    }
+  ]
+}
